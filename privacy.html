@@ -1,110 +1,519 @@
-# MorningCoffee Privacy Policy
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-**Last updated: December 29, 2026**
+    <title>Privacy Policy | MorningCoffee</title>
 
-## 1. Introduction
+    <meta name="description"
+          content="Privacy Policy for the MorningCoffee personal newspaper application.">
 
-MorningCoffee is a personal desktop application designed to collect news from RSS feeds, organize articles, generate newspaper-style PDF documents, and upload those documents to Google Drive.
+    <style>
+        :root {
+            --background: #f7f4ed;
+            --surface: #ffffff;
+            --coffee: #493628;
+            --green: #344e41;
+            --accent: #a67c52;
+            --text: #333333;
+            --muted: #777777;
+            --border: #e5ded3;
+        }
 
-This Privacy Policy explains how the application accesses, uses, and stores information.
+        * {
+            box-sizing: border-box;
+        }
 
-## 2. Information We Access
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+        }
 
-MorningCoffee requests authorization to access Google Drive through Google OAuth 2.0.
+        header {
+            background: var(--coffee);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
 
-The application uses the following Google API scope:
+        header h1 {
+            font-size: 2.8rem;
+            margin: 0;
+        }
 
-**Google Drive API: `drive.file`**
+        header p {
+            color: #e8d8c3;
+        }
 
-This permission allows MorningCoffee to create and manage files associated with the application.
+        nav {
+            background: var(--green);
+            text-align: center;
+            padding: 15px;
+        }
 
-MorningCoffee does not request unrestricted access to all files in the user's Google Drive account.
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
 
-## 3. How Google Drive Data Is Used
+        nav a:hover {
+            text-decoration: underline;
+        }
 
-Google Drive access is used exclusively for the following purposes:
+        main {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
 
-- Creating folders for newspaper archives.
-- Uploading generated PDF newspapers.
-- Checking whether previously generated newspaper files exist.
-- Updating newspaper files created or managed by MorningCoffee.
+        article {
+            background: var(--surface);
+            padding: 45px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
 
-Google Drive data is not used for advertising, profiling, or marketing.
+        h2 {
+            color: var(--coffee);
+            font-size: 1.5rem;
+            margin-top: 40px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 10px;
+        }
 
-## 4. Local Data Storage
+        h2:first-of-type {
+            margin-top: 25px;
+        }
 
-MorningCoffee stores application data locally on the user's computer.
+        p {
+            margin-bottom: 18px;
+        }
 
-This may include:
+        ul {
+            padding-left: 25px;
+        }
 
-- Collected news headlines and summaries.
-- Article categories and source links.
-- Local SQLite database files.
-- Generated HTML and PDF newspaper files.
-- Google OAuth authentication tokens.
+        li {
+            margin-bottom: 10px;
+        }
 
-OAuth tokens are stored locally to maintain authorized access to Google Drive.
+        a {
+            color: var(--green);
+        }
 
-Users are responsible for protecting access to their local computer and application files.
+        code {
+            background: var(--background);
+            padding: 3px 6px;
+            border-radius: 4px;
+            overflow-wrap: anywhere;
+        }
 
-## 5. Data Sharing
+        .updated {
+            color: var(--muted);
+            font-style: italic;
+        }
 
-MorningCoffee does not sell, rent, or share Google user data with advertisers or data brokers.
+        .notice {
+            background: var(--background);
+            border-left: 4px solid var(--green);
+            padding: 18px 22px;
+            margin: 25px 0;
+        }
 
-The application does not intentionally transmit Google Drive file contents or OAuth tokens to an independent MorningCoffee server.
+        footer {
+            background: var(--coffee);
+            color: #e8d8c3;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
 
-Google Drive operations are performed through Google's authorized APIs.
+        footer a {
+            color: white;
+        }
 
-## 6. Third-Party News Sources
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
 
-MorningCoffee collects publicly available information from RSS feeds provided by third-party news publishers.
+            article {
+                padding: 25px 20px;
+            }
 
-The application may store article titles, summaries, publication dates, and source URLs.
+            nav a {
+                display: inline-block;
+                margin: 5px 10px;
+            }
+        }
+    </style>
+</head>
 
-MorningCoffee is not affiliated with these publishers.
+<body>
 
-Users can access original articles through the source links included in generated newspapers.
+<header>
+    <h1>☕ MorningCoffee</h1>
+    <p>Privacy Policy</p>
+</header>
 
-## 7. Data Retention and Deletion
+<nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+</nav>
 
-Locally stored news data and generated files remain on the user's computer until they are deleted.
+<main>
 
-PDF newspapers uploaded to Google Drive remain in the user's Google Drive account until deleted or otherwise managed by the user.
+<article>
 
-Users can remove locally stored application data and generated files.
+    <h1>MorningCoffee Privacy Policy</h1>
 
-## 8. Revoking Google Access
+    <p class="updated">
+        Last updated: December 29, 2026
+    </p>
 
-Users can revoke MorningCoffee's Google account access through their Google Account security settings.
+    <div class="notice">
+        MorningCoffee is a personal desktop application.
+        Google Drive access is used to store newspaper
+        PDF files generated by the application.
+    </div>
 
-Revoking access prevents the application from performing further authorized Google Drive operations until permission is granted again.
+    <h2>1. Introduction</h2>
 
-Previously generated PDF files are not automatically deleted when access is revoked.
+    <p>
+        MorningCoffee is an independently developed
+        personal desktop application designed to collect
+        news from RSS feeds, organize news articles,
+        generate newspaper-style PDF documents,
+        and upload those documents to Google Drive.
+    </p>
 
-## 9. Security
+    <p>
+        This Privacy Policy describes how MorningCoffee
+        accesses, processes, stores, and manages information.
+    </p>
 
-MorningCoffee uses Google's OAuth 2.0 authorization mechanism.
+    <h2>2. Information Accessed</h2>
 
-The application does not require users to provide their Google account passwords directly to MorningCoffee.
+    <p>
+        MorningCoffee requests authorization to access
+        Google Drive using Google OAuth 2.0.
+    </p>
 
-Authentication tokens and configuration files should be kept private and should not be published in public repositories.
+    <p>
+        The application requests the following
+        Google API permission:
+    </p>
 
-## 10. Children's Privacy
+    <p>
+        <strong>Google Drive API:</strong>
+        <code>https://www.googleapis.com/auth/drive.file</code>
+    </p>
 
-MorningCoffee is a general-purpose personal news organization application and is not specifically designed for children.
+    <p>
+        This permission allows the application to
+        create and manage files associated with
+        MorningCoffee.
+    </p>
 
-The application does not intentionally collect personal information from children.
+    <p>
+        MorningCoffee does not request unrestricted
+        access to all files in the user's Google
+        Drive account.
+    </p>
 
-## 11. Changes to This Policy
+    <h2>3. How Google User Data Is Used</h2>
 
-This Privacy Policy may be updated when the application's functionality or data handling practices change.
+    <p>
+        Google Drive authorization is used exclusively
+        to support the application's newspaper
+        storage workflow.
+    </p>
 
-Updates will be published on this page with a revised date.
+    <p>
+        Authorized operations may include:
+    </p>
 
-## 12. Contact
+    <ul>
+        <li>
+            Creating folders for organizing newspaper editions.
+        </li>
 
-For privacy-related questions or concerns, users may contact the project maintainer through the kerem.uygan@gmail.com
+        <li>
+            Uploading generated PDF newspapers to Google Drive.
+        </li>
 
----
+        <li>
+            Checking the status of files managed
+            by MorningCoffee.
+        </li>
 
-[Return to MorningCoffee](index.html)
+        <li>
+            Updating previously uploaded newspaper editions.
+        </li>
+    </ul>
+
+    <p>
+        Google user data is not used for advertising,
+        marketing, or behavioral profiling.
+    </p>
+
+    <h2>4. Local Data Storage</h2>
+
+    <p>
+        MorningCoffee operates locally on the user's
+        computer and stores application-related
+        information locally.
+    </p>
+
+    <p>
+        Locally stored information may include:
+    </p>
+
+    <ul>
+        <li>Collected news headlines and summaries.</li>
+        <li>Article categories and source URLs.</li>
+        <li>SQLite database files.</li>
+        <li>Generated HTML and PDF newspaper files.</li>
+        <li>Google OAuth authorization tokens.</li>
+    </ul>
+
+    <p>
+        Google OAuth tokens are stored locally
+        to maintain authorized Google Drive access
+        between application sessions.
+    </p>
+
+    <p>
+        The application does not operate a centralized
+        MorningCoffee server for collecting or storing
+        Google account information.
+    </p>
+
+    <h2>5. Data Sharing and Disclosure</h2>
+
+    <p>
+        MorningCoffee does not sell, rent, or share
+        Google user data with advertisers,
+        marketing companies, or data brokers.
+    </p>
+
+    <p>
+        Google Drive operations are performed through
+        Google's authorized APIs.
+    </p>
+
+    <p>
+        The application does not intentionally transmit
+        Google OAuth tokens or Google Drive file contents
+        to an independent MorningCoffee server.
+    </p>
+
+    <h2>6. Third-Party News Sources</h2>
+
+    <p>
+        MorningCoffee retrieves publicly available
+        information from third-party RSS news feeds.
+    </p>
+
+    <p>
+        This information may include:
+    </p>
+
+    <ul>
+        <li>Article headlines.</li>
+        <li>Article summaries.</li>
+        <li>Publication dates.</li>
+        <li>Original article URLs.</li>
+        <li>Publisher information.</li>
+    </ul>
+
+    <p>
+        News articles and related content remain
+        the property of their respective publishers.
+    </p>
+
+    <p>
+        MorningCoffee is not affiliated with
+        these news organizations.
+    </p>
+
+    <h2>7. Data Retention</h2>
+
+    <p>
+        Locally stored application data remains
+        on the user's computer until it is
+        removed by the user or the application.
+    </p>
+
+    <p>
+        Generated newspaper PDF files uploaded
+        to Google Drive remain in the user's
+        Google Drive account until they are
+        deleted or otherwise managed by the user.
+    </p>
+
+    <h2>8. Data Deletion</h2>
+
+    <p>
+        Users can delete locally stored MorningCoffee
+        data, including generated newspapers,
+        databases, and authentication tokens.
+    </p>
+
+    <p>
+        Users can also delete MorningCoffee-generated
+        PDF files directly from their Google Drive.
+    </p>
+
+    <p>
+        Deleting local OAuth tokens removes the
+        application's locally stored authorization
+        credentials.
+    </p>
+
+    <p>
+        Users should also revoke Google account
+        access if they no longer wish to authorize
+        the application.
+    </p>
+
+    <h2>9. Revoking Google Account Access</h2>
+
+    <p>
+        Users may revoke MorningCoffee's Google
+        account access at any time.
+    </p>
+
+    <p>
+        Access can be managed through:
+    </p>
+
+    <p>
+        <a href="https://myaccount.google.com/permissions"
+           target="_blank"
+           rel="noopener noreferrer">
+            Google Account Third-Party Access Settings
+        </a>
+    </p>
+
+    <p>
+        Once authorization is revoked, MorningCoffee
+        cannot perform further authorized Google Drive
+        operations until permission is granted again.
+    </p>
+
+    <p>
+        Revoking access does not automatically
+        delete previously uploaded newspaper files.
+    </p>
+
+    <h2>10. Security</h2>
+
+    <p>
+        MorningCoffee uses Google's OAuth 2.0
+        authorization system.
+    </p>
+
+    <p>
+        Users authenticate directly through Google's
+        official authorization interface.
+    </p>
+
+    <p>
+        MorningCoffee does not require users to
+        provide their Google account passwords
+        directly to the application.
+    </p>
+
+    <p>
+        OAuth tokens and configuration files
+        should be protected from unauthorized
+        access and should never be published
+        in public repositories.
+    </p>
+
+    <h2>11. Children's Privacy</h2>
+
+    <p>
+        MorningCoffee is a general-purpose
+        personal news organization application
+        and is not specifically designed for children.
+    </p>
+
+    <p>
+        The application does not intentionally
+        collect personal information from children.
+    </p>
+
+    <h2>12. Changes to This Privacy Policy</h2>
+
+    <p>
+        This Privacy Policy may be updated
+        when the application's features
+        or data handling practices change.
+    </p>
+
+    <p>
+        Updated versions will be published
+        on this page with a revised date.
+    </p>
+
+    <h2>13. Contact</h2>
+
+    <p>
+        For questions or concerns regarding
+        MorningCoffee and this Privacy Policy,
+        please contact the project maintainer
+        through the project's GitHub repository.
+    </p>
+
+    <p>
+        <a href="https://github.com/Huldaerus/morningcoffee-pages/issues"
+           target="_blank"
+           rel="noopener noreferrer">
+            MorningCoffee GitHub Issues
+        </a>
+    </p>
+
+    <h2>14. Disclaimer</h2>
+
+    <p>
+        MorningCoffee is an independent
+        personal software project.
+    </p>
+
+    <p>
+        It is not affiliated with,
+        endorsed by, or sponsored by Google.
+    </p>
+
+</article>
+
+</main>
+
+<footer>
+    <p><strong>☕ MorningCoffee</strong></p>
+
+    <p>
+        <a href="index.html">Home</a>
+        |
+        <a href="privacy.html">Privacy Policy</a>
+        |
+        <a href="https://github.com/Huldaerus/morningcoffee-pages">
+            GitHub
+        </a>
+    </p>
+
+    <p>
+        Independent Personal Software Project
+    </p>
+</footer>
+
+</body>
+</html>
